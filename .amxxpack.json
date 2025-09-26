@@ -1,0 +1,18 @@
+{
+  "compiler": {
+    "dir": "./.compiler",
+    "version": "1.9.0-git5294",
+    "dev": true
+  },
+  "include": [
+    "./.compiler/include"
+  ],
+  "input": {
+    "scripts": "./src/scripts"
+  },
+  "output": {
+    "plugins": "./ag/addons/amxmodx/plugins",
+    "scripts": "./ag/addons/amxmodx/scripting",
+    "include": "./ag/addons/amxmodx/scripting/include"
+  }
+}
